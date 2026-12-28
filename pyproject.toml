@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "additive-interaction"
+version = "0.1.0"
+description = "RERI, AP and SI additive interaction measures with delta-method confidence intervals"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+license = { text = "MIT" }
+authors = [{ name = "Adamu Galadima Dagona" }]
+
+[tool.setuptools]
+packages = ["additive_interaction"]
