@@ -13,3 +13,5 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: pip install numpy
       - run: python -m unittest discover -s tests -v
+        env:
+          PYTHONPATH: .
