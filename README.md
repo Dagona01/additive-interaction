@@ -1,4 +1,6 @@
 # additive-interaction
+[![tests](https://github.com/Dagona01/additive-interaction/actions/workflows/tests.yml/badge.svg)](https://github.com/Dagona01/additive-interaction/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25899990.svg)](https://doi.org/10.5281/zenodo.25899990)
 
 Small, dependency-light Python tool that calculates **additive interaction** measures from a logistic regression: **RERI** (relative excess risk due to interaction), **AP** (attributable proportion) and **SI** (synergy index), with delta-method 95% confidence intervals.
 
